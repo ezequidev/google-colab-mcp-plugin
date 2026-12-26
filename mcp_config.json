@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "colab": {
+      "url": "https://colaboratory.googleapis.com/mcp",
+      "authProviderType": "google_credentials",
+      "timeoutSeconds": 600
+    }
+  }
+}

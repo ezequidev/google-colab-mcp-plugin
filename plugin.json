@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "google-colab",
+  "displayName": "Google Colab",
+  "version": "1.0.0",
+  "description": "Manage Google Colab runtimes and execute Python code in Jupyter kernels via the remote colaboratory.googleapis.com MCP server.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "ezequidev"
+  },
+  "homepage": "https://developers.google.com/colab/api/reference/mcp",
+  "repository": "https://github.com/ezequidev/google-colab-mcp-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "google-colab",
+    "colab",
+    "jupyter",
+    "python",
+    "gpu",
+    "tpu",
+    "notebook",
+    "runtime",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Check my Colab subscription tier, eligible GPU/TPU specs, and any active runtimes",
+    "Reuse an existing Colab runtime (or create an eligible one), open a session, and run a Python script",
+    "Help me set up and verify authentication for the Google Colab MCP server"
+  ]
+}
